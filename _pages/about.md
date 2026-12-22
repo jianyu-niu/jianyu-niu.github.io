@@ -24,6 +24,7 @@ This project aims to design simple and scalable BFT consensus protocols. Related
 This project explores integrations of confidential computing and various distributed computing techniques like blockchains and Federated Learning. Related works include Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Narrator/Narrator-Pro (state continuity system, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)), Achilles (TEE-assisted BFT, [EuroSys'25]()), TeeRollup/Mercury (Rollup/Bridge, [TC'25](https://arxiv.org/abs/2409.14647)/[TDSC'26](https://arxiv.org/abs/2409.14640)), Dist-FL (TEE-assisted FL, [TIFS'26](https://ieeexplore.ieee.org/abstract/document/11614556)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (Hybrid TEE-assisted BFT, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
 
 ## News
+* (2026/12) Our work on the security of TEE-assisted LLM inference has been accepted to ICLR'27.
 * (2026/11) I'm delighted to receive the Distinguished Reviewer Award from [ACM SoCC'26](https://acmsocc.org/2026/).  
 * (2026/08) Our work, *Raftel*, a hybrid TEE-assisted BFT, has been accepted to [EuroSys'27](https://arxiv.org/abs/2609.09742).
 * (2026/07) Our work, *Manta*, a flexible asynchronous DAG framework, has been accepted to [NSDI'27](https://www.usenix.org/conference/nsdi27/presentation/yu-mohan).
