@@ -17,6 +17,9 @@ The following lists a selection of my recent publications. For a complete list, 
 
 Conference Papers
 ------
+1. **<small>[ICLR'27]</small> Beyond Static Masks: Attacking and Defending TEE-Assisted LLM Inference**  
+   <ins>Yuan Chang<sup>†</sup></ins>, Ju Yang<sup>†</sup>, Zheng Zhang, **Jianyu Niu**, and Yinqian Zhang  
+   _International Conference on Learning Representations (ICLR)_, 2027.  
 1. **<small>[EuroSys'27]</small> Breaking Fault Lines: Unifying TEE-Assisted BFT Consensus in Partially Trusted Worlds**  
 <ins>Xiaoqing Wen</ins>, <ins>Tong Liu</ins>,  **Jianyu Niu<sup>*</sup>**, Jialin Li, Cong Wang, Yinqian Zhang, and Chen Feng  
 _European Conference on Computer Systems_, Rabat, Morocco, Apr 2027.   
