@@ -16,19 +16,18 @@ My research lies at the intersection of distributed systems and security, with a
 ### Blockchain Systems
 
 * **BFT Consensus Protocols.**  
-  We design simple, scalable, and robust BFT consensus protocols. *Representative works:* Hermes (structured transmission, [TDSC'21](https://ieeexplore.ieee.org/document/9543565)), Fast-HotStuff (robust chained BFT, [TDSC'23](https://arxiv.org/abs/2010.11454)), Stratus (shared mempool, [ICDE'23](https://github.com/gitferry/bamboo-stratus)), EBFT (extreme simplicity, [TDSC'26](https://doi.org/10.1109/TDSC.2026.3673924)/[Homepage](https://ebftalgorithm.github.io/)), Ladon/Orthrus/Hydra (multi-BFT consensus, [EuroSys'25](https://arxiv.org/abs/2409.10954)/[ICDE'25](https://arxiv.org/abs/2501.14732)/[ICDE'26](https://arxiv.org/abs/2511.05843)), and Manta (asynchronous DAG, [NSDI'27](https://www.usenix.org/conference/nsdi27/presentation/yu-mohan)).
+  We design simple, scalable, and robust BFT consensus protocols. *Representative works:* Hermes (structured transmission, [TDSC'21](https://ieeexplore.ieee.org/document/9543565)), Fast-HotStuff (chained BFT, [TDSC'23](https://arxiv.org/abs/2010.11454)), Stratus (shared mempool, [ICDE'23](https://github.com/gitferry/bamboo-stratus)), EBFT (simplicity, [TDSC'26](https://doi.org/10.1109/TDSC.2026.3673924), [Homepage](https://ebftalgorithm.github.io/)), Ladon/Orthrus/Hydra (multi-BFT consensus, [EuroSys'25](https://arxiv.org/abs/2409.10954)/[ICDE'25](https://arxiv.org/abs/2501.14732)/[ICDE'26](https://arxiv.org/abs/2511.05843)), and Manta (asynchronous DAG, [NSDI'27](https://www.usenix.org/conference/nsdi27/presentation/yu-mohan)).
 
 * **Incentives and Security Analysis.**  
   We analyze the incentives, performance, and security of blockchain protocols under strategic and adversarial settings. *Representative works:* Selfish mining in Ethereum ([ICDCS'19](https://arxiv.org/abs/1901.04620)) and Bitcoin-NG ([Performance'20](https://arxiv.org/pdf/2001.05082.pdf)), chained HotStuff ([INFOCOM'21](https://arxiv.org/abs/2107.04947)/[TDSC'25](https://doi.org/10.1109/TDSC.2025.3540980)), Crystal (block withholding resilience, [TDSC'22](https://arxiv.org/abs/2312.00741)), Ethereum's private transactions ([ACSAC'24](https://ieeexplore.ieee.org/document/10917395)), leadership democracy of chained BFT ([ToN'26](https://arxiv.org/abs/2501.02970)), responsiveness of chained BFT ([TDSC'26](https://arxiv.org/abs/2501.03695)), and Solana's PoH ([Security'26](https://www.usenix.org/conference/usenixsecurity26/presentation/feng)).
 
 ### Confidential Computing
 
-* **TEEs' State Continuity.**
-
+* **TEEs' State Continuity.**  
   We design distributed mechanisms to ensure state integrity and continuity of trusted execution environments (TEEs) against rollback attacks and system failures. *Representative works:* Narrator/Narrator-Pro ([CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)) and [CHIMERA](https://arxiv.org/abs/2606.09101).
 
-* **TEE-Assisted Consensus.**  
-  We leverage TEEs to improve the fault tolerance, performance, and scalability of distributed consensus protocols. *Representative works:* Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Achilles (rollback-resilient BFT, [EuroSys'25](https://dl.acm.org/doi/10.1145/3689031.3717457)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (hybrid TEE-assisted BFT, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
+* **TEE-Assisted BFT Consensus.**  
+  We leverage TEEs to improve the fault tolerance, performance, and scalability of BFT protocols. *Representative works:* Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Achilles (rollback-resilience, [EuroSys'25](https://dl.acm.org/doi/10.1145/3689031.3717457)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (hybrid TEE/non-TEE, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
 
 * **TEE-Assisted Distributed Applications.**  
   We explore the integration of TEEs with emerging distributed computing applications. *Representative works:* TeeRollup (blockchain rollups, [TC'25](https://arxiv.org/abs/2409.14647)), Mercury (cross-chain exchange, [TDSC'26](https://arxiv.org/abs/2409.14640)), and Dist-FL (secure federated learning, [TIFS'26](https://ieeexplore.ieee.org/abstract/document/11614556)).
