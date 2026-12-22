@@ -24,7 +24,7 @@ My research lies at the intersection of distributed systems and security, with a
 ### Confidential Computing
 
 * **TEEs' State Continuity.**  
-  We design distributed mechanisms to ensure state integrity and continuity of trusted execution environments (TEEs) against rollback attacks and system failures. *Representative works:* Narrator/Narrator-Pro ([CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)) and [CHIMERA](https://arxiv.org/abs/2606.09101).
+  We design distributed mechanisms to ensure state integrity and continuity of trusted execution environments (TEEs) against rollback attacks. *Representative works:* Narrator/Narrator-Pro ([CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)) and [CHIMERA](https://arxiv.org/abs/2606.09101).
 
 * **TEE-Assisted BFT Consensus.**  
   We leverage TEEs to improve the fault tolerance, performance, and scalability of BFT protocols. *Representative works:* Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Achilles (rollback-resilience, [EuroSys'25](https://dl.acm.org/doi/10.1145/3689031.3717457)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (hybrid TEE/non-TEE, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
