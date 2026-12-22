@@ -10,19 +10,37 @@ redirect_from:
 
 I am currently a Research Fellow at [City University of Hong Kong](https://www.cityu.edu.hk/) (CityU), working with [Prof. Cong Wang](https://www.cs.cityu.edu.hk/~congwang/). Previously, I was a Research Assistant Professor at [Southern University of Science and Technology](https://www.sustech.edu.cn/en/) (SUSTech), working with [Prof. Yinqian Zhang](https://yinqian.org/) from 2021-2025. I received my Ph.D. degree from [The University of British Columbia](https://ok.ubc.ca/) (UBC) in Sep. 2021, under the supervision of [Prof. Chen Feng](https://engineering.ok.ubc.ca/about/contact/chen-feng/). 
 
-
 ## Research
-My research interests lie in distributed systems and security, with a focus on emerging technologies including blockchain systems, confidential computing, and Agentic AI. My goal is to build trustworthy distributed infrastructures that remain secure, scalable, reliable, and confidential under increasingly dynamic and heterogeneous environments. Below are several representative research directions.
 
-### Performance and Security Analysis
-This project aims to analyze the security and performance of distributed systems, with a focus on the incentives of blockchains. Related analysis include selfish mining in Ethereum ([ICDCS'19](https://arxiv.org/abs/1901.04620)) and Bitcoin-NG ([Performance'20](https://arxiv.org/pdf/2001.05082.pdf)), chained HotStuff ([INFOCOM'21](https://arxiv.org/abs/2107.04947)/[TDSC'25]()),  Crystal (block withholding resilience, [TDSC'22](https://arxiv.org/abs/2312.00741)), Ethereum's private transactions ([ACSAC'24](https://jianyu-niu.github.io/)), chained BFT framework ([ToN'26](https://arxiv.org/pdf/2501.02970)/[TDSC'26](https://www.computer.org/csdl/journal/tq/5555/01/11592485/2hLQR8NLsUE)), Solana's PoH ([Security'26](https://www.usenix.org/conference/usenixsecurity26)).
+My research lies at the intersection of distributed systems and security, with a focus on **blockchain systems**, **distributed confidential computing**, and **agentic AI systems**. I aim to understand fundamental security and performance trade-offs and build *scalable, reliable, and trustworthy systems*.
+### Blockchain Systems
 
-###  Scalable BFT Consensus Design
-This project aims to design simple and scalable BFT consensus protocols. Related works include Hermes (structured transmission, [TDSC'21](https://ieeexplore.ieee.org/document/9543565)), Fast-HotStuff (robust chained BFT, [TDSC'23](https://arxiv.org/abs/2010.11454)), Stratus (shared mempool, [ICDE'23](https://github.com/gitferry/bamboo-stratus)), EBFT (extreme simplicity, [TDSC'26]()/[Homepage](https://ebftalgorithm.github.io/)), Ladon/Orthrus/Hydra (multi-BFT consensus, [EuroSys'25](https://arxiv.org/abs/2409.10954)/[ICDE'25](https://arxiv.org/abs/2501.14732)/[ICDE'26](https://arxiv.org/abs/2511.05843)), and Manta (asynchronous DAG, [NSDI'27](https://www.usenix.org/conference/nsdi27/presentation/yu-mohan)).
+* **BFT Consensus Protocols.**  
+  We design simple, scalable, and robust BFT consensus protocols. *Representative works:* Hermes (structured transmission, [TDSC'21](https://ieeexplore.ieee.org/document/9543565)), Fast-HotStuff (robust chained BFT, [TDSC'23](https://arxiv.org/abs/2010.11454)), Stratus (shared mempool, [ICDE'23](https://github.com/gitferry/bamboo-stratus)), EBFT (extreme simplicity, [TDSC'26](https://doi.org/10.1109/TDSC.2026.3673924)/[Homepage](https://ebftalgorithm.github.io/)), Ladon/Orthrus/Hydra (multi-BFT consensus, [EuroSys'25](https://arxiv.org/abs/2409.10954)/[ICDE'25](https://arxiv.org/abs/2501.14732)/[ICDE'26](https://arxiv.org/abs/2511.05843)), and Manta (asynchronous DAG, [NSDI'27](https://www.usenix.org/conference/nsdi27/presentation/yu-mohan)).
 
-### Distributed Confidential Computing
-This project explores integrations of confidential computing and various distributed computing techniques like blockchains and Federated Learning. Related works include Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Narrator/Narrator-Pro (state continuity system, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)), Achilles (TEE-assisted BFT, [EuroSys'25]()), TeeRollup/Mercury (Rollup/Bridge, [TC'25](https://arxiv.org/abs/2409.14647)/[TDSC'26](https://arxiv.org/abs/2409.14640)), Dist-FL (TEE-assisted FL, [TIFS'26](https://ieeexplore.ieee.org/abstract/document/11614556)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (Hybrid TEE-assisted BFT, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
+* **Incentives and Security Analysis.**  
+  We analyze the incentives, performance, and security of blockchain protocols under strategic and adversarial settings. *Representative works:* Selfish mining in Ethereum ([ICDCS'19](https://arxiv.org/abs/1901.04620)) and Bitcoin-NG ([Performance'20](https://arxiv.org/pdf/2001.05082.pdf)), chained HotStuff ([INFOCOM'21](https://arxiv.org/abs/2107.04947)/[TDSC'25](https://doi.org/10.1109/TDSC.2025.3540980)), Crystal (block withholding resilience, [TDSC'22](https://arxiv.org/abs/2312.00741)), Ethereum's private transactions ([ACSAC'24](https://ieeexplore.ieee.org/document/10917395)), leadership democracy of chained BFT ([ToN'26](https://arxiv.org/abs/2501.02970)), responsiveness of chained BFT ([TDSC'26](https://arxiv.org/abs/2501.03695)), and Solana's PoH ([Security'26](https://www.usenix.org/conference/usenixsecurity26/presentation/feng)).
 
+### Confidential Computing
+
+* **TEEs' State Continuity.**
+
+  We design distributed mechanisms to ensure state integrity and continuity of trusted execution environments (TEEs) against rollback attacks and system failures. *Representative works:* Narrator/Narrator-Pro ([CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560620)/[TDSC'24](https://ieeexplore.ieee.org/abstract/document/10480251)) and [CHIMERA](https://arxiv.org/abs/2606.09101).
+
+* **TEE-Assisted Consensus.**  
+  We leverage TEEs to improve the fault tolerance, performance, and scalability of distributed consensus protocols. *Representative works:* Engraft (confidential consensus, [CCS'22](https://dl.acm.org/doi/10.1145/3548606.3560639)), Achilles (rollback-resilient BFT, [EuroSys'25](https://dl.acm.org/doi/10.1145/3689031.3717457)), Fides (TEE-assisted DAG, [VLDB'26](https://dl.acm.org/doi/abs/10.14778/3836663.3836690)), and Raftel (hybrid TEE-assisted BFT, [EuroSys'27](https://arxiv.org/abs/2609.09742)).
+
+* **TEE-Assisted Distributed Applications.**  
+  We explore the integration of TEEs with emerging distributed computing applications. *Representative works:* TeeRollup (blockchain rollups, [TC'25](https://arxiv.org/abs/2409.14647)), Mercury (cross-chain exchange, [TDSC'26](https://arxiv.org/abs/2409.14640)), and Dist-FL (secure federated learning, [TIFS'26](https://ieeexplore.ieee.org/abstract/document/11614556)).
+
+### Agentic AI Systems
+
+* **Secure LLM Serving.**  
+  We investigate the security and privacy of LLM serving systems. *Representative works:* Prompt leakage via KV-cache sharing ([NDSS'25](https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/)), semantic cache poisoning ([NDSS'26](https://www.ndss-symposium.org/ndss-paper/when-cache-poisoning-meets-llm-systems-semantic-cache-poisoning-and-its-countermeasures/)), and GateFlow (confidential LLM inference, [ICLR'27](https://openreview.net/forum?id=RlW0Jx9mSG)).
+
+* **Reliable Agentic Systems.**  
+  We study fault tolerance, state management, and secure recovery in agentic systems. *Representative works:* Secure recovery ([Safe to Resume?](https://arxiv.org/abs/2608.29381)).
+  
 ## News
 * (2026/12) Our work on the security of TEE-assisted LLM inference has been accepted to ICLR'27.
 * (2026/11) I'm delighted to receive the Distinguished Reviewer Award from [ACM SoCC'26](https://acmsocc.org/2026/).  
