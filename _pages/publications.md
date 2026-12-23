@@ -88,7 +88,7 @@ _IEEE Transactions on Dependable and Secure Computing_, 2026.
 **Jianyu Niu<sup>†</sup>**, Runchao Han<sup>†</sup>, <ins>Hanzheng Lyu</ins>, Ivan Beschastnikh, Yinqian Zhang, Chen Feng   
 _IEEE Transactions on Dependable and Secure Computing_, 2026.   
 [[Homepage with
- Animation ]](https://ebftalgorithm.github.io/) [[One variant used in VeChain]](https://github.com/vechain/VIPs/blob/master/vips/VIP-220.md) [[Selected as reading list by Stanford EE374]](http://web.stanford.edu/class/ee374/)  
+ Animation ]](https://ebftalgorithm.github.io/) [[One variant used in VeChain]](https://github.com/vechain/VIPs/blob/master/vips/VIP-220.md) [[Selected as reading list by Stanford EE374]](https://web.stanford.edu/class/ee374/)  
 1. **<small>[ToN]</small> Leader Rotation Is Not Enough: Scrutinizing Leadership Democracy of Chained BFT Consensus**   
 **Jianyu Niu**, <ins>Yining Tang</ins>, Runchao Han, Chen Feng, and Yinqian Zhang      
 _IEEE/ACM Transactions on Networking_, 2026. 
@@ -107,7 +107,7 @@ _IEEE Transactions on Dependable and Secure Computing_, 2024.
 1. **<small>[TDSC]</small>  Fast-Hotstuff: A Fast and Resilient Hotstuff Protocol**   
 Mohammad M. Jalalzai, **Jianyu Niu**, Chen Feng, and Fangyu Gai  
 _IEEE Transactions on Dependable and Secure Computing_, 2023.  
-[[Selected as reading list by Stanford EE374]](http://web.stanford.edu/class/ee374/) [\[Used in Deso](https://revolution.deso.com/), [Plasma](https://docs.plasma.to/), [and Zilliqa 2.0\]](https://blog.zilliqa.com/evm-and-the-road-to-zilliqa-2-0-upgrading-network-efficiency/)  
+[[Selected as reading list by Stanford EE374]](https://web.stanford.edu/class/ee374/) [\[Used in Deso](https://revolution.deso.com/), [Plasma](https://docs.plasma.to/), [and Zilliqa 2.0\]](https://blog.zilliqa.com/evm-and-the-road-to-zilliqa-2-0-upgrading-network-efficiency/)  
 1. **<small>[TDSC]</small>SodsBC: A Practical Post-quantum by Design Asynchronous Blockchain Framework**  
 Shlomi Dolev, Bingyong Guo, **Jianyu Niu**, and Ziyu Wang (**Alphabetically ordered**)  
 _IEEE Transactions on Dependable and Secure Computing_, 2023.  
